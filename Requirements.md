@@ -2,7 +2,8 @@
 CoffeeMaker is being extended to include customer and staff roles. Additionally, the order functionality will be updated to indicate order status.
 
 ## Glossary: 
-*Users must authenticate into the system to access their functionality.
+Users must authenticate into the system to access their functionality.
+
 Customer: can order a beverage. 
 Staff: Staff can create recipes, ingredients, and maintain inventory. 
 

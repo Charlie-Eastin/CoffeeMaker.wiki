@@ -1,5 +1,5 @@
 ## Introduction:
-(Overview of the requirements document and new or modified requirements or tasks)
+CoffeeMaker is being extended to include customer and staff roles. Additionally, the order functionality will be updated to indicate order status.
 
 ## Glossary: 
 (Define any terms and user roles here; provide enough information so that your document can stand alone.

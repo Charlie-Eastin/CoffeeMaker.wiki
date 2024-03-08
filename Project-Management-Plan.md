@@ -1,8 +1,16 @@
 ## Introduction
 
+The main goals of the upcoming sprints are to enable the CoffeeMaker system to support customer and staff roles, customer orders, and the ability for a customer to see when an order is done and pickup their order. This will allow the CoffeeMaker system to be used in a tangible way where there is a transaction between a customer and staff.
+
+We also aim to complete a guide for developers to help with adding future functionality, and a guide for users to help them use the system. 
+
 ## Feature Based Roles
 
+
+
 ## Process Plan
+
+
 
 ## Development Plan 
 

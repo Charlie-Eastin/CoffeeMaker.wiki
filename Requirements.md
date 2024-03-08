@@ -28,3 +28,6 @@ All front end pages respond within one second of input
 
 ## Constraints: 
 (Constraints on development from the customer)
+Front end written in Agular/JS
+Back end written in Java
+Database uses SQL

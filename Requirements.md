@@ -10,6 +10,14 @@ Staff: Staff can create recipes, ingredients, and maintain inventory.
 ## Functional Requirements: 
 (Model your functional requirements as user stories (each enhancement should map to one or more user stories). Each user story should adhere to the correct template (as a… I want to …. so I can….) and include at least one acceptance test in the correct format (given… when…. then…). There must also be user stories for non-functional requirements, including logging)
 
+User Story: as a customer I want to place a beverage order so the coffee maker staff can make me a coffee
+
+Acceptance Test: given a customer placed a beverage order when coffeemaker is running then an order will be input into the system
+
+User Story: as a staff member I want to create recipes in coffeemaker so I can receive customer orders of recipes in coffeemaker
+User Story: as a staff member I want to 
+User Story: as a staff member I want to 
+
 ## Non-Functional Requirements: 
 (Any requirements that are not related to system functionality, like performance)
 

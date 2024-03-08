@@ -1,10 +1,10 @@
-Introduction- 
+## Introduction
 
-Feature Based Roles- 
+## Feature Based Roles
 
-Process Plan- 
+## Process Plan
 
-Development Plan 
+## Development Plan 
 
 ## Iteration 0 Tasks
 

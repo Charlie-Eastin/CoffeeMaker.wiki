@@ -2,7 +2,7 @@
 Meeting at Hill every Sunday at scheduled time for the week. Subject to change, planned by when2meet. Planned within Lab every Friday.
 Discord, and updates every significant progress or at least once every two days. 
 
-Decision Making- 
+Decision Making- Team Leader @dsgratta and sub team leads are rotated for each feature and iteration.
 
 Agendas for Meetings- Scrums for weekly iteration tasks but for previous days and coming days rather than yesterday and today.
 
@@ -24,7 +24,7 @@ Inclusiveness- Some teammates may be more knowledgeable than others in certain a
 
 Keeping on Task- Provide each other updates multiple times and be responsive in discord as to update other team members if they ask how a certain development is going.
 
-Leadership and roles- Scrum roles, product owner, developers and scrum master.
+Leadership and roles- Scrum roles, product owner, developers and scrum master. Split into teams on features and iterations, roles for scrums will be established weekly before scrum.
 
 # Accountability
 

@@ -20,6 +20,8 @@ Acceptance Test: given a customer placed a beverage order when coffeemaker is ru
 
 User Story: as a staff member I want to see the list of customer orders so I can select an order to fulfill
 
+Acceptance Test: given the coffeemaker has a list of orders to be make when a staff selects a beverage 
+
 User Story: as a staff member I want to create recipes in coffeemaker so I can receive customer orders of recipes in coffeemaker
 User Story: as a staff member I want to create ingredients in coffeemaker in order to store information for the inventory and recipe for 
 User Story: as a staff member I want to maintain the inventory in order to update ingredient amounts in storage in order to have enough resources to make beverages

@@ -1,6 +1,6 @@
-User records:
-Username: user
-password: password
+User records:<br>
+Username: user <br>
+password: password <br>
 
 |Test ID|Test Description|Expected Results|Actual Results|
 |-------|----------------|----------------|--------------|

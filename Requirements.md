@@ -1,4 +1,5 @@
-## Introduction ##: Overview of the requirements document and new or modified requirements or tasks.
+## Introduction
+: Overview of the requirements document and new or modified requirements or tasks.
 
 Glossary: Define any terms and user roles here. You may use definitions from the iTrust requirements and from earlier homeworks. You need to provide enough information so that your document can stand alone.
 

@@ -24,6 +24,7 @@ User Story: as a staff member I want to maintain the inventory in order to updat
 
 ## Non-Functional Requirements: 
 (Any requirements that are not related to system functionality, like performance)
+All front end pages respond within one second of input
 
 ## Constraints: 
 (Constraints on development from the customer)

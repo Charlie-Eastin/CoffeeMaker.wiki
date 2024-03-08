@@ -1,9 +1,9 @@
 # Team Procedures 
 
-#Work Quality
+# Work Quality
 
-#Team Participation
+# Team Participation
 
-#Accountability
+# Accountability
 
-#Consequences for Non-participation
+# Consequences for Non-participation

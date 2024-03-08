@@ -15,7 +15,7 @@ User Story: as a customer I want to place a beverage order so the coffee maker s
 Acceptance Test: given a customer placed a beverage order when coffeemaker is running then an order will be input into the system
 
 User Story: as a staff member I want to create recipes in coffeemaker so I can receive customer orders of recipes in coffeemaker
-User Story: as a staff member I want to 
+User Story: as a staff member I want to create ingredients in coffeemaker in order to store information for the inventory and recipe for 
 User Story: as a staff member I want to 
 
 ## Non-Functional Requirements: 

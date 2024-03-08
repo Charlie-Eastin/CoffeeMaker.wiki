@@ -16,7 +16,11 @@ Acceptance Test: given a user provides correct authentication then an they will 
 
 User Story: as a customer I want to place a beverage order so I can get the coffee maker to display an order for staff to make
 
-Acceptance Test: given a customer placed a beverage order when coffeemaker is running then an order will be input into the system
+Acceptance Test: given a customer tries to place a beverage order when coffeemaker is running then an order will be input into the system
+
+User Story: as a customer I want to see when my order is ready so I can know when to pick up the coffee
+
+Acceptance Test: given a customer placed an order when that order is read then the customer display will update to represent their ready order
 
 User Story: as a staff member I want to see the list of customer orders so I can select an order to fulfill
 

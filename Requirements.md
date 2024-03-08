@@ -14,9 +14,11 @@ User Story: as a user I want to log into coffee maker staff by authenticating so
 
 Acceptance Test: given a user provides correct authentication then an they will be logged into coffeemaker
 
-User Story: as a customer I want to place a beverage order so the coffee maker staff can make me a coffee
+User Story: as a customer I want to place a beverage order so I can get the coffee maker to display an order for staff to make
 
 Acceptance Test: given a customer placed a beverage order when coffeemaker is running then an order will be input into the system
+
+User Story: as a staff member I want to see the list of customer orders so I can select an order to fulfill
 
 User Story: as a staff member I want to create recipes in coffeemaker so I can receive customer orders of recipes in coffeemaker
 User Story: as a staff member I want to create ingredients in coffeemaker in order to store information for the inventory and recipe for 

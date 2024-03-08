@@ -1,6 +1,10 @@
-User records:<br>
+***Test User records:<br>***
+User One: <br>
 Username: user <br>
 password: password <br>
+User Two: <br>
+username: administrator <br>
+password adminPassword
 
 |Test ID|Test Description|Expected Results|Actual Results|
 |-------|----------------|----------------|--------------|

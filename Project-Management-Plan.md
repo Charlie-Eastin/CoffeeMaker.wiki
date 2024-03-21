@@ -25,10 +25,10 @@ We also aim to complete a guide for developers to help with adding future functi
 ## Iteration 0 Tasks
 
 
-None = Loaded into iteration, but not worked on yet.
-In Progress = Actively coding.
-Acceptance = Unit tests and system tests associated with story pass.
-Delivered = In Main Branch after acceptance testing.
+None = Loaded into iteration, but not worked on yet. <br>
+In Progress = Actively coding. <br>
+Acceptance = Unit tests and system tests associated with story pass. <br>
+Delivered = In Main Branch after acceptance testing. <br>
 | Task                                               | Issue # | Owner | Status     | Estimated Person Hours | Actual Person Hours | Comments |
 |-----------------------------------------------------|--------:|-------|------------|----------------------: |------------------: |--------- |
 | Add CoffeeMaker and set up Github          | #1     | caeastin| Done| 1                      |   2-3               | Issues with getting the CoffeeMaker running, ended up having to restart uploading the repo and fixing the POM file  |

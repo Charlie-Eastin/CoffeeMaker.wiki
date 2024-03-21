@@ -26,8 +26,8 @@ We also aim to complete a guide for developers to help with adding future functi
 
 | Task                                               | Issue # | Owner | Status     | Estimated Person Hours | Actual Person Hours | Comments |
 |-----------------------------------------------------|--------:|-------|------------|----------------------: |------------------: |--------- |
-| Add CoffeeMaker and set up Github          | #1     | jknizle   | in progress    | 1                      |                  |  |
+| Add CoffeeMaker and set up Github          | #1     | cae   | in progress    | 1                      |                  |  |
 | Requirements    | #2      | gjbenson   | in progress  | 3                      |                   |  |
-| System Test Plan          | #3      | cae and jej  | in progress | 3                      |                   | |
-| Team Forming- Ground rules | #4 | team | in progress| 2 | |
-| Team Forming- Team Goals | #5 | team | in progress | <1 | |
+| System Test Plan          | #3      | jkn and jej  | in progress | 3                      |        1 +           | |
+| Team Forming- Ground rules | #4 | team | Done | 2 | <1 |
+| Team Forming- Team Goals | #5 | team | Done| <1 | <1|

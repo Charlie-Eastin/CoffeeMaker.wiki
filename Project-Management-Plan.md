@@ -8,11 +8,11 @@ We also aim to complete a guide for developers to help with adding future functi
 
 |Feature |Iteration #| Subteam 1 | Subteam 2 | 
 |--------|-----------|-----------|-----------|
-|User Roles | | | |
-|View and Fulfil Beverage Orders| | | |
-|Customer Order Pickup| | | |
-|Developers Guide | | | |
-|User's Guide | | | |
+|User Roles | Iteration 1 | | |
+|View and Fulfil Beverage Orders| Iteration 2 | | |
+|Customer Order Pickup| Iteration 2 | | |
+|Developers Guide | Iteration 1| | |
+|User's Guide | Iteration 2 | | |
 
 ## Process Plan
 

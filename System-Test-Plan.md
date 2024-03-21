@@ -29,3 +29,4 @@ Beans: 1<br>
 |testAuthenticateUser <br>|Preconditions: CoffeeMaker is running. <br> 1. Open CoffeeMaker <br> 2. Enter "user" for username and "password" for password. <br> 3. Click Log in.|The user should be taken to the home screen with all of the user's options.| (FILL) |
 |testOrderBeverage|Preconditions: testAuthenticateUser has passed.<br>1. Click "Order beverage" <br> 2. Click on Mocha<br> 3. Click "Order"|The staff page should show Mocha as an order along with the timestamp of the order. The user should see the status of their order as in progress.| (FILL) |
 |testUpdateOrderStatus|Preconditions: testOrderBeverage has passed.<br>1. Check status after staff have confirmed order.|Status should be "Ready"| (FILL)|
+|

@@ -6,11 +6,11 @@ The first step that we took in determining which CoffeeMaker project to move for
 
 ### System Tests & Current Functionality 
 
-Use Case 1: Not all menu options are there, as "Add Ingredient" has been consolidated into "Update Inventory", however for the purposes of overall requirements, this still works
+Use Case 1: Not all menu options are there, as "Add Ingredient" has been consolidated into "Update Inventory", however for the purposes of overall requirements, this still works 
 
 Use Case 2: Fields for name, price, and ingredients can be entered. 
 
-The only issue is that the user can enter 0 for price and ingredient amount. This is a simple fix. 
+One issue is that the user can enter 0 for price and ingredient amount. This is a simple fix. Another potential issue is that the ingredient fields 
 
 Use Case 3: 
 

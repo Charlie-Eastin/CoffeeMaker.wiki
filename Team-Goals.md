@@ -4,15 +4,15 @@ Foster a collaborative work environment and master common software engineering t
 
 Functional Goals- 
 
-Implement user and admin roles.
-Staff view and fulfill orders 
-Users can see when their order is complete.
-Developers guide 
-User guide
+Implement user and admin roles.<br>
+Staff view and fulfill orders <br>
+Users can see when their order is complete. <br>
+Developers guide <br>
+User guide <br>
 
 Possible non-required functionality goals 
 
-Add Order history 
-Security Audit 
-UI enchancements
-Additional User role - barista, manager
+Add Order history <br>
+Security Audit <br>
+UI enchancements <br>
+Additional User role - barista, manager <br>

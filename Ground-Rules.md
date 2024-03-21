@@ -28,12 +28,18 @@ Leadership and roles- Scrum roles, product owner, developers and scrum master. S
 
 # Accountability
 Team members are expected to attend all labs and scheduled meetings and are required to complete a fair split of work every week in terms of tasks. 
+
 Team members are accountable for the code and tests they write and should peer review and test others code. 
+
 Expected communication is on points of significant progress and at least once every two days while their task is open. 
+
 Their expected commitment should be about the expected hours it takes to complete their given task based on the project management wiki. They will report their hours to the wiki.
+
 In the event of unfulfilled commitments for the week, the responsible team member should notify the team as early as possible and others will have to account for them, in this case it is expected that the shared work will be spread out and made up over the weeks following such an event.
 
 # Consequences for Non-participation
 At low non-participation, the team will notify the team member and request that they provide an update.
+
 If more non-participation, team will notify the TS if anything too egregious occurs, for the most part our team can communicate and make up for lost work along the weeks with  practical notice.
+
 Depending on the lost time and work, a point deduction will be assessed on the milestone grades up to 10 points and 5 points on the final grade.

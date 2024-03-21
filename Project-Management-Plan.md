@@ -8,7 +8,7 @@ We also aim to complete a guide for developers to help with adding future functi
 
 |Feature |Iteration #| Subteam 1 | Subteam 2 | 
 |--------|-----------|-----------|-----------|
-|User Roles | Iteration 1 | | |
+|User Roles | Iteration 1 | static design: caestin <br> Sequence design: jdknizle  endpoints: |Wireframes/navmap: jejacks8 <br> Task flows: Spencer <br>|
 |View and Fulfil Beverage Orders| Iteration 2 | | |
 |Customer Order Pickup| Iteration 2 | | |
 |Developers Guide | Iteration 1| | |

@@ -19,4 +19,12 @@ Give your project time to build. If you happen to experience issues with your pr
 
 There's a properties file that need to be set up for CoffeeMaker to talk with the SQL database via your account. Copy Coffeemaker/src/main/resources/application.yml.template to Coffeemaker/src/main/resources/application.yml and add in your database credentials (password). Renaming the application.yml file to anything else will mean that it will not get caught by gitignore and you will expose your credentials to the public, a glaring security issue. If you or anyone on the team accidentally uploads their credentials, remove them from the repository as soon as possible.
 
+## To run CoffeeMaker
+1. Open Eclipse and locate the CoffeeMaker in the package manager
+2. Right click on CoffeeMaker and click on the "Run As" button in the ui displayed after right clicking
+3. Select "Java Application" from the window opened by the "Run As" button
+4. The "Select Java Application" window should now be visible, locate and select the "CoffeeMakerApplication - edu.ncsu.csc.CoffeeMaker" option then press the "OK" button to run CoffeeMaker as a Java application.
+5. In your web browser, enter "http://localhost:8080/" in the search bar and search
 
+### Error flows when trying to run
+# TODO:fill out

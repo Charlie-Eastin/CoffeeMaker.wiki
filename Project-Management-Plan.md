@@ -43,7 +43,7 @@ Delivered = In Main Branch after acceptance testing. <br>
 
 | Task                                               | Issue # | Owner | Status     | Estimated Person Hours | Actual Person Hours | Comments |
 |-----------------------------------------------------|--------:|-------|------------|----------------------: |------------------: |--------- |
-| Complete Use Cases for user roles| | | | | |
+| Complete Use Cases for user roles| [#7](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/7) | In Progress |Team| 1 | | |
 | Complete static design for user roles| [#2](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/2) | Charlie| None| 3 | | |
 | Complete sequence design for user roles| [#3](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/3) | Jeremiah | None| 2 | | |
 | Complete endpoint design for user roles| [#4](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/4) | Jeremiah, Charlie| None| 1 | | |

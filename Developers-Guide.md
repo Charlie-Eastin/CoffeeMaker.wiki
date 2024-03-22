@@ -37,3 +37,8 @@ wrong version of java, wrong compiled like in itrust, sql not running? etc?
 3. (Individual): Run individual tests by type by selecting a specific test class and then selecting Run as > JUnit Test.
 
 If tests seem to fail for no reason, drop your database (through MySQL Workbench or similar) and rerun. Running all of the tests will obviously take the most time and individual will take the least.
+
+
+## Run CheckStyle
+
+CoffeeMaker has been set up with the CSC Checkstyle configuration in src/test/resources/reporting/csc_checkstyle.xml. The requirement for the @author tag has been removed, so you can update your local Checkstyle to use the updated configuration file in your CoffeeMaker project.

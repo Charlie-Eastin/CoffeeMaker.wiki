@@ -61,3 +61,7 @@ Staff:
 Customer:
 - Order Beverage (Tentative)
 - Sign Up (Tentative, would be accessed before login and depends on design)
+
+### Misc Notes
+
+- Some work will need to be done on documentation to get it up to agreed upon standards

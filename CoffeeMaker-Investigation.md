@@ -50,6 +50,7 @@ Again, very little will have to be refactored in the backend in order to meet th
 Here are the main index pages that will be associated with each type of user: 
 
 Staff: 
+- Index-Staff 
 - Update Inventory
 - Update Recipe
 - Edit Recipe
@@ -59,6 +60,7 @@ Staff:
 - Sign Up Staff Member (Tentative, REALLY depends on design)
 
 Customer:
+- Index-Customer
 - Order Beverage (Tentative)
 - Sign Up (Tentative, would be accessed before login and depends on design)
 

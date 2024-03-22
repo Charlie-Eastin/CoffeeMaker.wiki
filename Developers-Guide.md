@@ -8,7 +8,7 @@ If you cloned your repository using eGit, the repository will be listed in the G
 
 In the Git Repositories view, select the Refresh button in the top level tool bar. This will update the Eclipse view of the repositories as updated on your file system.
 
-### To import CoffeeMaker :
+### To import CoffeeMaker
 
     Right click in the Package Explorer and select Import... > Maven > Existing Maven Projects.
     Browse to your repository location

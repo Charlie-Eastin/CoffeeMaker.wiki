@@ -37,3 +37,19 @@ Delivered = In Main Branch after acceptance testing. <br>
 | CoffeeMaker investigation | #4 | dsgratta | in progress | 3 |   | Slight issue where entering 0 price is allowed. |
 | Team Forming- Ground rules | #4 | team | Delivered | 2 | <1 |
 | Team Forming- Team Goals | #5 | team | Delivered | <1 | <1|
+
+
+## Iteration 1 Tasks:
+
+| Task                                               | Issue # | Owner | Status     | Estimated Person Hours | Actual Person Hours | Comments |
+|-----------------------------------------------------|--------:|-------|------------|----------------------: |------------------: |--------- |
+| Complete static design for user roles| (FILL) | Charlie| None| 3 | | |
+| Complete sequence design for user roles| (FILL) | Jeremiah | None| 2 | | |
+| Complete endpoint design for user roles| (FILL) | Jeremiah, Charlie| None| 1 | | |
+| Complete wireframe design for user roles| (FILL) | Joseph| None| 3 | | |
+| Complete task flows  for user roles| (FILL) | Spencer| None| 2 | | |
+| Complete backend implementation  for user roles| (FILL) | Charlie, Jeremiah| None| 5 | | |
+| Complete frontend implementation  for user roles| (FILL) | Grant, Joseph, Spencer| None| 5 | | |
+| Complete Developer's guide| (FILL) | Grant| None| 3 | | |
+
+

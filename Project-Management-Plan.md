@@ -8,8 +8,8 @@ We also aim to complete a guide for developers to help with adding future functi
 
 |Feature |Iteration #| Subteam 1 | Subteam 2 | 
 |--------|-----------|-----------|-----------|
-|User Roles | Iteration 1 | static design: caestin <br> Sequence design: jdknizle <br> endpoints: Team <br> Backend: Charlie, Jeremiah | Wireframes/navmap: jejacks8 <br> Task flows: Spencer <br> Frontend: Spencer, Grant, Joseph |
-|View and Fulfil Beverage Orders| Iteration 2 |static design: caestin <br> Sequence design: jdknizle <br> endpoints: Team <br> Backend: Charlie, Jeremiah | Wireframes/navmap: jejacks8 <br> Task flows: Spencer <br> Frontend: Spencer, Grant, Joseph|
+|User Roles | Iteration 1 | static design: caeastin <br> Sequence design: jdknizle <br> endpoints: Team <br> Backend: Charlie, Jeremiah | Wireframes/navmap: jejacks8 <br> Task flows: Spencer <br> Frontend: Spencer, Grant, Joseph |
+|View and Fulfil Beverage Orders| Iteration 2 |static design: caeastin <br> Sequence design: jdknizle <br> endpoints: Team <br> Backend: Charlie, Jeremiah | Wireframes/navmap: jejacks8 <br> Task flows: Spencer <br> Frontend: Spencer, Grant, Joseph|
 |Customer Order Pickup| Iteration 2 | static design: Charlie<br> Sequence design: Jeremiah <br> endpoints: Charlie<br> Backend: Charlie, Jeremiah | Wireframes/navmap: jejacks8 <br> Task flows: Spencer <br> Frontend: Spencer, Grant, Joseph | |
 |Developers Guide | Iteration 1| Grant ||
 |User's Guide | Iteration 2 | Jeremiah | |

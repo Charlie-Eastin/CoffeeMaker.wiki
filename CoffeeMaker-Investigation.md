@@ -2,7 +2,7 @@
 
 The first step that we took in determining which CoffeeMaker project to move forward with was eliminating those which still had known outstanding bugs. If a team member was outright against using their codebase for this reason, we elected to not even consider theirs. This only left two remaining projects which were then tested. We then started the system tests, and very quickly found one of the projects to be clearer, easier to use, and less prone to slight hiccups than the other. We tentatively decided to move forward with that project, but before deciding this for sure, we needed to more thoroughly test and examine it. The following testing stages will be examining this project to determine whether it will be a good starting point for the team project. 
 
-# Testing Stage
+# Testing & Review Stage
 
 ### System Tests & Current Functionality 
 
@@ -28,14 +28,36 @@ Use Case 6: The order beverage functionality works as given. However, one intere
 
 ### Frontend Review
 
-
+With the issues listed above, it would be wise to refactor anywhere in the frontend code where a min field for an input is set to 0. In terms of using this code for the newer implementation, it's hard to say exactly which elements might get used without a design to go off of. But just from looking at the requirements here are some observations: 
+- The ability for the user to input text, having it be saved, and sending it to a database will be crucial for the user authentication requirement
+- The ability to move between webpages via some user action
+- The ability to load in objects from a database, list them out, and have the user select one for some purpose. This functionality is demonstrated via the radiobutton selection for editing a recipe. This will be important for the View and Fulfill Beverage Orders requirement, as well as the Customer Order Pickup functionality
 
 ### REST API Review
 
-
+The existing functionality shouldn't need any refactorization to fit the new requirements. There isn't much overlap between what currently happens and what will need to happen. Of course, additions will need to be made to the MappingController class and more API Controllers might need to be made, but that's a given. In terms of using the current implementations for the new requirements, here are some observations: 
+- The ability to post objects will be important for establishing new users and their roles
+- Depending on the design, it might be important to be able to update the recipes that are associated with a particular user's orders. Re-using some of the code used for updating ingredients associated with a recipe could work. 
+- The ability to retrieve lists of objects will be important for the View and Fulfill Beverage Orders requirement
 
 ### Backend Review
 
-
+Again, very little will have to be refactored in the backend in order to meet the main requirements of the upcoming iterations. The classes as they are serve to meet the current requirements, and should be enough to build off of. In terms of using the current implementations for the new requirements, here are some observations: 
+- One possibility for the design is having a Customer class with one-to-many Order objects associated with it - each order object containing a recipe (and possibly other information). Each order might also keep track of the customer that is associated with it. This type of relationship is similar to the relationship of Recipes with Ingredients. Using the current Recipe and Ingredient models as a basis for the Customer and Order models might be ideal. 
 
 ### User Roles 
+
+Here are the main index pages that will be associated with each type of user: 
+
+Staff: 
+- Update Inventory
+- Update Recipe
+- Edit Recipe
+- Delete Recipe
+- Make Coffee (Tentative, may remove)
+- Fulfill Order (Tentative, depends on design)
+- Sign Up Staff Member (Tentative, REALLY depends on design)
+
+Customer:
+- Order Beverage (Tentative)
+- Sign Up (Tentative, would be accessed before login and depends on design)

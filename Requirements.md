@@ -1,5 +1,5 @@
 ## Introduction:
-CoffeeMaker is being extended to include customer and staff roles. Additionally, the order functionality will be updated to indicate order status.
+CoffeeMaker is being extended to include customer and staff roles. The customer will be able to order coffee available in the coffeemaker (the recipe exists and there are enough ingredients) and then see their order when the order is ready; The order functionality will be updated to indicate order status to facilitate this customer use. Staff will be the ones stocking and using the inventory for recipes to supply (and notify when ready) items to customers.
 
 ## Glossary: 
 Users must authenticate into the system to access their functionality.

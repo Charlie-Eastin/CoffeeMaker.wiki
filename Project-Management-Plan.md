@@ -33,7 +33,7 @@ Delivered = In Main Branch after acceptance testing. <br>
 |-----------------------------------------------------|--------:|-------|------------|----------------------: |------------------: |--------- |
 | Add CoffeeMaker and set up Github          | #1     | caeastin| Done| 1                      |   2-3               | Issues with getting the CoffeeMaker running, ended up having to restart uploading the repo and fixing the POM file  |
 | Requirements    | #2      | gjbenson   | Delivered  | 3                      |          1-2         |  |
-| System Test Plan          | #3      | jkn and jej  | Delivered | 3                      |        1 + 1          |  |
+| System Test Plan          | #3      | jkn and jej  | Delivered | 3                      |        1 + 1          | Most system tests failed due to features being unimplemented so far. |
 | CoffeeMaker investigation | #4 | dsgratta | in progress | 3 |   |  |
 | Team Forming- Ground rules | #4 | team | Delivered | 2 | <1 |
 | Team Forming- Team Goals | #5 | team | Delivered | <1 | <1|

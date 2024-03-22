@@ -28,6 +28,7 @@ There's a properties file that need to be set up for CoffeeMaker to talk with th
 
 ### Error flows when trying to run
 # TODO:fill out
+wrong version of java, wrong compiled like in itrust, sql not running? etc?
 
 ## To run tests
 

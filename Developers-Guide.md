@@ -17,4 +17,6 @@ In the Git Repositories view, select the Refresh button in the top level tool ba
 
 Give your project time to build. If you happen to experience issues with your project building, try to shut down Eclipse, delete the .m2 directory in your user directory, and restart Eclipse with Maven.
 
+There's a properties file that need to be set up for CoffeeMaker to talk with the SQL database via your account. Copy Coffeemaker/src/main/resources/application.yml.template to Coffeemaker/src/main/resources/application.yml and add in your database credentials (password). Renaming the application.yml file to anything else will mean that it will not get caught by gitignore and you will expose your credentials to the public, a glaring security issue. If you or anyone on the team accidentally uploads their credentials, remove them from the repository as soon as possible.
+
 

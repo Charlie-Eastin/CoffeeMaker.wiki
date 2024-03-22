@@ -15,7 +15,7 @@ We also aim to complete a guide for developers to help with adding future functi
 |User's Guide | Iteration 2 | Jeremiah | |
 
 ## Process Plan
-
+We will follow our assigned tasks and ask on discord if we need help on a task or if we will not complete it on time. We will aim to split the work evenly and to play to each other's strengths. We will make issues for our tasks so that it'll be easy to monitor the progress of a certain task.
 
 
 ## Development Plan 

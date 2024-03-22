@@ -1,6 +1,6 @@
 The developer's guide details how to setup, test, and run CoffeeMaker.
 
-## Import CoffeeMaker into your Eclipse Workspace
+## Importing CoffeeMaker into your Eclipse Workspace
 
 If you cloned your repository on the command line, you'll need to add a reference to the repository in Eclipse by adding a local repository in the Git Repositories view.
 
@@ -8,7 +8,7 @@ If you cloned your repository using eGit, the repository will be listed in the G
 
 In the Git Repositories view, select the Refresh button in the top level tool bar. This will update the Eclipse view of the repositories as updated on your file system.
 
-### To import your project:
+### To import CoffeeMaker :
 
     Right click in the Package Explorer and select Import... > Maven > Existing Maven Projects.
     Browse to your repository location

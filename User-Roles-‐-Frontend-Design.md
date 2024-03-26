@@ -37,7 +37,7 @@
 ## Login Wireframe and flow 
 The buttons and prompts to enter the password must be clear to the user. I choose to implement a typical looking login page for ease of use. There must also be clear error messages in the event of the user login failing, due to multiple reasons.
 
-![Login Page] (https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/2/user_roles-frontend-report/CoffeeMaker-Individual/images/WireframeUR1.png)
+![Login Page](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/2/user_roles-frontend-report/CoffeeMaker-Individual/images/WireframeUR1.png)
 
 
 ## Customer Home Page

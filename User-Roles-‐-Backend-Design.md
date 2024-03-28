@@ -29,5 +29,36 @@ In the event that the user is already logged in, Spring Security _should_ not al
 
 **GET**
 
+Name of Function: getUser()
+
+Relative URL: /api/v1/users/{username}
+
+Description: REST API method to gain access to a specific (already authenticated) user.
+
+JSON Data for a customer user:
+```
+[
+     {
+         "name": "customer"
+         "password": "secretWord"
+         "type": "Customer"
+         "money": 10
+     {
+]
+```
+JSON Data for a staff user with no orders:
+```
+[
+     {
+         "name": "staffMember"
+         "password": "secretWord"
+         "type": "Staff"
+         "orders": {}
+     {
+]
+```
+
+Return a status of 200/OK if the user exists (and has been authenticated). Return a status of 404 if user is not found.
+
 
 

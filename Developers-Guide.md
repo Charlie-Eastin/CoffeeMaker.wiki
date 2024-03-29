@@ -42,3 +42,14 @@ If tests seem to fail for no reason, drop your database (through MySQL Workbench
 ## Run CheckStyle
 
 CoffeeMaker has been set up with the CSC Checkstyle configuration in src/test/resources/reporting/csc_checkstyle.xml. The requirement for the @author tag has been removed, so you can update your local Checkstyle to use the updated configuration file in your CoffeeMaker project.
+
+## Run Maven Build
+
+Maven is set up to run locally so you can start testing what the build will look like on Github Actions. The goals are clean test checkstyle:checkstyle.
+
+If you don't want to use Eclipse, you can also run CoffeeMaker in development mode directly from the command line. To run the main CoffeeMaker server, run mvn spring-boot:run. Note that to run any of these, you'll need to have Maven on your path. If you do not, instructions are available [here](https://maven.apache.org/install.html).
+
+## Push to GitHub
+
+After the initial configuration is complete and your CoffeeMaker is working locally, one team member should push the project to [GitHub](http://github.ncsu.edu/). Ensure that the project structure is correct and make sure your application.yml file is not in your repository.
+

@@ -49,3 +49,36 @@ Front end written in Agular/JS
 Back end written in Java
 
 Database uses SQL
+
+
+# Use Cases
+
+## Use Case #1: Login Menu
+
+### Preconditions 
+- User has started the program
+- Optional: Username and Password information for a user 
+### Main Flow
+- A user enters a username and password 
+- A user submits username and password and is logged into the system 
+### Subflows
+- [Customer Login] The username and password match an existing customer and the user is brought to the customer index page 
+- [Staff Login] The username and password match an existing staff member and the user is brought to the staff index page
+### Alternative Flows
+- [Invalid Fields] If the username does not match an existing username or a password does not match for an existing username, the user is not logged into the system and an error message is displayed. 
+- [Already Logged In] If the user is already logged in with another browser, the user is not logged into the system and an error message is displayed 
+
+## Use Case #2: User Options
+
+### Preconditions 
+[UC1] User has successfully logged in as a customer
+### Main Flow
+- Main menu for Users displays
+- User views a recipe list of available recipes 
+### Subflows
+- [Customer Login] The username and password match an existing customer and the user is brought to the customer index page 
+- [Staff Login] The username and password match an existing staff member and the user is brought to the staff index page
+### Alternative Flows
+- [Invalid Fields] If the username does not match an existing username or a password does not match for an existing username, the user is not logged into the system and an error message is displayed. 
+- [Already Logged In] If the user is already logged in 
+

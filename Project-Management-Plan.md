@@ -50,7 +50,7 @@ Delivered = In Main Branch after acceptance testing. <br>
 | Complete wireframe design for user roles| [#5](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/5) | Joseph| Delivered| 3 | 2|Completed wireframes for user login page, including home pages for customer and staff and their flows to existing functionality. |
 | Complete task flows  for user roles| [#6](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/6) | Spencer| Delivered| 1 | 0.5 | |
 | Complete backend implementation  for user roles| (FILL) | Charlie, Jeremiah| None| 5 | | |
-| Complete frontend implementation  for user roles| (FILL) | Grant, Joseph, Spencer| None| 5 | | |
+| Complete frontend implementation  for user roles| [#10](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/10) | Grant, Joseph, Spencer| In Progress | 5 | | |
 | Complete Developer's guide| [#15](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/15) | Grant| In progress| 3 | | |
 
 

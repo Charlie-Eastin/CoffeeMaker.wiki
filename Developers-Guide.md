@@ -53,3 +53,15 @@ If you don't want to use Eclipse, you can also run CoffeeMaker in development mo
 
 After the initial configuration is complete and your CoffeeMaker is working locally, one team member should push the project to [GitHub](http://github.ncsu.edu/). Ensure that the project structure is correct and make sure your application.yml file is not in your repository.
 
+## Share Project
+
+The other team members should now clone the repository and import CoffeeMaker to their workspace by following the instructions starting with "Import CoffeeMaker into Eclipse Workspace", above. Don't forget to import as a Maven project and set up your database properties (inlcuding a application yml file if you don't have one because you won't get it thought git)!
+
+## CoffeeMaker REST API Information
+# TODO:FILL IN
+
+## Test Naming Conventions
+ask about surefire plugin?
+
+## User Information Storing
+ask if this is necessary/desired

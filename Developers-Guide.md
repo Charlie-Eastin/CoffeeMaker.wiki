@@ -62,6 +62,7 @@ The other team members should now clone the repository and import CoffeeMaker to
 
 ## Test Naming Conventions
 ask about surefire plugin?
+Local tests should contain the word "Test" like for testing a recipe it would be recipeTest or TestRecipe. Multiple words shouldn't be separated by a space or underscore but instead be capitalized to distinguish when a word starts and ends. 
 
 ## User Information Storing
 ask if this is necessary/desired

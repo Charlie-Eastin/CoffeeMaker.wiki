@@ -27,8 +27,8 @@ There's a properties file that need to be set up for CoffeeMaker to talk with th
 5. In your web browser, enter "http://localhost:8080/" in the search bar and search
 
 ### Error flows when trying to run
-# TODO:fill out
-wrong version of java, wrong compiled like in itrust, sql not running? etc?
+if prompted that coffeemaker was compiled or ran with a newer version of Java, make sure to update the version you are using in order to compile correctly.
+
 
 ## To run tests
 
@@ -55,14 +55,13 @@ After the initial configuration is complete and your CoffeeMaker is working loca
 
 ## Share Project
 
-The other team members should now clone the repository and import CoffeeMaker to their workspace by following the instructions starting with "Import CoffeeMaker into Eclipse Workspace", above. Don't forget to import as a Maven project and set up your database properties (inlcuding a application yml file if you don't have one because you won't get it thought git)!
+The other team members should now clone the repository and import CoffeeMaker to their workspace by following the instructions starting with "Import CoffeeMaker into Eclipse Workspace", above. Don't forget to import as a Maven project and set up your database properties (including a application yml file if you don't have one because you won't get it thought git)!
 
 ## CoffeeMaker REST API Information
-# TODO:FILL IN
+When developing API endpoints, it can be helpful to test them outside of your regular development setting to make sure you have the JSON structure right. [Postman](https://www.postman.com/) is a great tool for this that you can check out to help isolate problem from your development environment. 
 
 ## Test Naming Conventions
-ask about surefire plugin?
-Local tests should contain the word "Test" like for testing a recipe it would be recipeTest or TestRecipe. Multiple words shouldn't be separated by a space or underscore but instead be capitalized to distinguish when a word starts and ends. 
+Local tests should contain the word "Test" like for testing a recipe it would be recipeTest or TestRecipe. Multiple words shouldn't be separated by a space or underscore but instead be capitalized to distinguish when a word starts and ends. Tests should also be located in the test file, which should be separate from the source folder that has the content that will be tested by the content of the test folder.
 
 ## User Information Storing
-ask if this is necessary/desired
+TBD

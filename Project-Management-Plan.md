@@ -51,6 +51,6 @@ Delivered = In Main Branch after acceptance testing. <br>
 | Complete task flows  for user roles| [#6](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/6) | Spencer| Delivered| 1 | 0.5 | |
 | Complete backend implementation  for user roles| (FILL) | Charlie, Jeremiah| None| 5 | | |
 | Complete frontend implementation  for user roles| [#10](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/10) | Grant, Joseph, Spencer| In Progress | 5 | | |
-| Complete Developer's guide| [#15](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/15) | Grant| Delivered| 3 | 4 | |
+| Complete Developer's guide| [#15](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/15) | Grant| Delivered| 3 | 4 | Will need to update once more information about user data is available/decided |
 
 

@@ -51,3 +51,8 @@ The staff home page is filled with a lot more options, all of which are already 
 
 ![Staff Home Page](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/2/user_roles-frontend-report/CoffeeMaker-Individual/images/WireframeStaff.png)
 
+
+# Design Alterations 
+
+When designing our login and index pages we had originally intended to have two different pages for the customer and the staff options, instead we decided to always go to the index page but read the users role and only display those options. We also decided against the use of pop-ups in our login page to indicate errors.
+

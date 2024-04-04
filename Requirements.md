@@ -12,25 +12,31 @@ Staff: Staff can create recipes, ingredients, and maintain inventory.
 
 User Story: as a user I want to log into coffee maker staff by authenticating so I can access the system
 
-Acceptance Test: given a user provides correct authentication then an they will be logged into coffeemaker
+- Acceptance Test: given a user provides correct authentication then an they will be logged into coffeemaker
 
 User Story: as a customer I want to place a beverage order so I can get the coffee maker to display an order for staff to make
 
-Acceptance Test: given a customer tries to place a beverage order when coffeemaker is running then an order will be input into the system
+- Acceptance Test: given a customer tries to place a beverage order when coffeemaker is running then an order will be input into the system
 
 User Story: as a customer I want to see when my order is ready so I can know when to pick up the coffee
 
-Acceptance Test: given a customer placed an order when that order is read then the customer display will update to represent their ready order
+- Acceptance Test: given a customer placed an order when that order is read then the customer display will update to represent their ready order
 
 User Story: as a staff member I want to see the list of customer orders so I can select an order to fulfill
 
-Acceptance Test: given the coffeemaker has a list of orders to be make when a staff selects a beverage 
+- Acceptance Test: given some customers have created a list of orders to be made and a staff member is logged in, then the list of customer orders is listed in the staff view and it is possible for the staff member to select an order, marking it as fulfilled
 
 User Story: as a staff member I want to create recipes in coffeemaker so I can receive customer orders of recipes in coffeemaker
 
-User Story: as a staff member I want to create ingredients in coffeemaker in order to store information for the inventory and recipe for 
+- Acceptance Test: given that a staff member has logged in and selected the 'create recipe' option, there is a display for creating recipes
+
+User Story: as a staff member I want to create ingredients in coffeemaker in order to store information for the inventory
+
+- Acceptance Test: given that a staff member has logged in and selected the 'edit inventory' option, there is a display for adding ingredients to the inventory
 
 User Story: as a staff member I want to maintain the inventory in order to update ingredient amounts in storage in order to have enough resources to make beverages
+
+- Acceptance Test: given that a staff member has logged in and selected the 'edit inventory' option, there is a display for updating the ingredient amounts in the inventory
 
 ## Non-Functional Requirements: 
 (Any requirements that are not related to system functionality, like performance)
@@ -49,6 +55,8 @@ Front end written in Agular/JS
 Back end written in Java
 
 Database uses SQL
+
+Security features must be implemented using Spring Security 
 
 
 # Use Cases

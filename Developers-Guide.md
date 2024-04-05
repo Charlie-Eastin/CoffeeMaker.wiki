@@ -29,14 +29,15 @@ There's a properties file that need to be set up for CoffeeMaker to talk with th
 ### Error flows when trying to run
 if prompted that coffeemaker was compiled or ran with a newer version of Java, make sure to update the version you are using in order to compile correctly.
 
+if you suddenly get WebSecurityConfig import errors then try making sure your pom file wasn't changed. If it was, see if reverting it to it's previous form fixes the WebSecurityConfig errors.
+
+If tests seem to fail for reasons pertaining to your data and/or data storage from previous testing, drop your database (through MySQL Workbench or similar) and rerun. Running all of the tests will obviously take the most time and individual will take the least.
 
 ## To run tests
 
 1. (All):Run all of the tests at once by right clicking on the src/test/java folder and selecting Run As > JUnit
 2. (By type): Run the tests by type by selecting each package and then selecting Run as > JUnit Test.
 3. (Individual): Run individual tests by type by selecting a specific test class and then selecting Run as > JUnit Test.
-
-If tests seem to fail for no reason, drop your database (through MySQL Workbench or similar) and rerun. Running all of the tests will obviously take the most time and individual will take the least.
 
 
 ## Run CheckStyle
@@ -63,5 +64,5 @@ When developing API endpoints, it can be helpful to test them outside of your re
 ## Test Naming Conventions
 Local tests should contain the word "Test" like for testing a recipe it would be recipeTest or TestRecipe. Multiple words shouldn't be separated by a space or underscore but instead be capitalized to distinguish when a word starts and ends. Tests should also be located in the test file, which should be separate from the source folder that has the content that will be tested by the content of the test folder.
 
-## User Information Storing
-TBD
+## User Information For Testing
+While performing system testing, remember that there are different roles (either staff or customer) that will impact what you can do. No two users, regardless of their roles, should have the same login information (username and password)

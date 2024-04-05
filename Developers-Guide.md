@@ -33,6 +33,8 @@ if you suddenly get WebSecurityConfig import errors then try making sure your po
 
 If tests seem to fail for reasons pertaining to your data and/or data storage from previous testing, drop your database (through MySQL Workbench or similar) and rerun. Running all of the tests will obviously take the most time and individual will take the least.
 
+If you're making a new class that is similar to a previous one but the new one's tests are failing then make sure the tags are correct on the new one by checking the old one.
+
 ## To run tests
 
 1. (All):Run all of the tests at once by right clicking on the src/test/java folder and selecting Run As > JUnit

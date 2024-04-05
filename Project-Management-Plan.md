@@ -9,8 +9,8 @@ We also aim to complete a guide for developers to help with adding future functi
 |Feature |Iteration #| Subteam 1 | Subteam 2 | 
 |--------|-----------|-----------|-----------|
 |User Roles | Iteration 1 | static design: caeastin <br> Sequence design: jdknizle <br> endpoints: Team <br> Backend: Charlie, Jeremiah | Wireframes/navmap: jejacks8 <br> Task flows: Spencer <br> Frontend: Spencer, Grant, Joseph |
-|View and Fulfil Beverage Orders| Iteration 2 |static design: caeastin <br> Sequence design: jdknizle <br> endpoints: Team <br> Backend: Charlie, Jeremiah | Wireframes/navmap: jejacks8 <br> Task flows: Spencer <br> Frontend: Spencer, Grant, Joseph|
-|Customer Order Pickup| Iteration 2 | static design: Charlie<br> Sequence design: Jeremiah <br> endpoints: Charlie<br> Backend: Charlie, Jeremiah | Wireframes/navmap: jejacks8 <br> Task flows: Spencer <br> Frontend: Spencer, Grant, Joseph | |
+|View and Fulfil Beverage Orders| Iteration 2 |static design: Jeremiah, Joseph <br> Sequence design: Jeremiah, Joseph <br> endpoints: Team <br> Backend: Jeremiah, Grant | Wireframes/navmap: Joseph <br> Task flows: Joseph <br> Frontend: Joseph, Grant|
+|Customer Order Pickup| Iteration 2 | static design: Charlie<br> Sequence design: Jeremiah <br> endpoints: Charlie<br> Backend: Charlie, Jeremiah | Wireframes/navmap: jejacks8 <br> Task flows: Spencer <br> Frontend: Spencer| |
 |Developers Guide | Iteration 1| Grant ||
 |User's Guide | Iteration 2 | Jeremiah | |
 
@@ -58,15 +58,15 @@ Delivered = In Main Branch after acceptance testing. <br>
 
 | Task                                               | Issue # | Owner | Status     | Estimated Person Hours | Actual Person Hours | Comments |
 |-----------------------------------------------------|--------:|-------|------------|----------------------: |------------------: |--------- |
-| Complete Use Cases for make/fulfill orders| [#7] | Team |None| 1 | | |
-| Complete Use Cases for customer pickup| [#7] | Team |None| 1 | | |
+| Complete Use Cases for make/fulfill orders| [#7] | Spencer |None| 1 | | |
+| Complete Use Cases for customer pickup| [#7] | Spencer |None| 1 | | |
 | Complete sequence design for make/fulfill orders| | Jeremiah |None| 2 | | |
-| Complete sequence design for customer pickup| | Jeremiah |None| 2 | | |
-| Complete endpoint design for make/fulfill orders| | Jeremiah, Charlie |None | 1 | | |
-| Complete endpoint design for customer pickup| | Jeremiah, Charlie |None | 1 | | |
+| Complete sequence design for customer pickup| | Charlie |None| 2 | | |
+| Complete endpoint design for make/fulfill orders| | Jeremiah |None | 1 | | |
+| Complete endpoint design for customer pickup| | Charlie |None | 1 | | |
 | Complete wireframe design for make/fulfill orders| | Joseph| None| 3 | 2| |
-| Complete wireframe design for customer pickup| | Joseph| None| 3 | 2| |
-| Complete task flows  for make/fulfill orders|  | Spencer| None| 1 | 0.5 | |
+| Complete wireframe design for customer pickup| | | Spencer| 3 | 2| |
+| Complete task flows  for make/fulfill orders|  | Joseph | None| 1 | 0.5 | |
 | Complete task flows  for customer pickup|  | Spencer| None| 1 | 0.5 | |
 |2B|
 | Complete backend implementation  for make/fulfill orders| [#25](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/25) | Charlie, Jeremiah| Delivered| 5 | 7 | |

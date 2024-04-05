@@ -60,7 +60,9 @@ Delivered = In Main Branch after acceptance testing. <br>
 |-----------------------------------------------------|--------:|-------|------------|----------------------: |------------------: |--------- |
 | Complete Use Cases for make/fulfill orders| [#7] | Spencer |None| 1 | | |
 | Complete Use Cases for customer pickup| [#7] | Spencer |None| 1 | | |
-| Complete sequence design for make/fulfill orders| | Jeremiah |None| 2 | | |
+| Complete backend static design make/fulfill| | Jeremiah/Joseph | None | | |
+| Complete backend static design customer pickup| | Charlie | None | | |
+| Complete sequence design for make/fulfill orders| | Jeremiah/Joseph |None| 2 | | |
 | Complete sequence design for customer pickup| | Charlie |None| 2 | | |
 | Complete endpoint design for make/fulfill orders| | Jeremiah |None | 1 | | |
 | Complete endpoint design for customer pickup| | Charlie |None | 1 | | |

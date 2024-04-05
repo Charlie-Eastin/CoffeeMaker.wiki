@@ -46,7 +46,7 @@ Delivered = In Main Branch after acceptance testing. <br>
 | Complete Use Cases for user roles| [#7](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/7) | Team |Delivered| 1 | | |
 | Complete static design for user roles| [#2](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/2) | Charlie| Delivered | 3 | 3 | |
 | Complete sequence design for user roles| [#3](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/3) | Jeremiah |Delivered| 2 | | |
-| Complete endpoint design for user roles| [#4](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/4) | Jeremiah, Charlie |Delivered| 1 | | |
+| Complete endpoint design for user roles| [#4](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/4) | Jeremiah, Charlie |Delivered| 1 | 1 | |
 | Complete wireframe design for user roles| [#5](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/5) | Joseph| Delivered| 3 | 2|Completed wireframes for user login page, including home pages for customer and staff and their flows to existing functionality. |
 | Complete task flows  for user roles| [#6](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/6) | Spencer| Delivered| 1 | 0.5 | |
 | Complete backend implementation  for user roles| [#25](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/25) | Charlie, Jeremiah| Delivered| 5 | 7 | |

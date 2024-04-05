@@ -67,7 +67,7 @@ Delivered = In Main Branch after acceptance testing. <br>
 | Complete endpoint design for make/fulfill orders| | Jeremiah |None | 1 | | |
 | Complete endpoint design for customer pickup| | Charlie |None | 1 | | |
 | Complete wireframe design for make/fulfill orders| | Joseph| None| 3 | 2| |
-| Complete wireframe design for customer pickup| | | Spencer| 3 | 2| |
+| Complete wireframe design for customer pickup| |Spencer |None | 3 | 2| |
 | Complete task flows  for make/fulfill orders|  | Joseph | None| 1 | 0.5 | |
 | Complete task flows  for customer pickup|  | Spencer| None| 1 | 0.5 | |
 |2B|

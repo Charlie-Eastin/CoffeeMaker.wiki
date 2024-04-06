@@ -69,7 +69,7 @@ Delivered = In Main Branch after acceptance testing. <br>
 | Complete wireframe design for make/fulfill orders|[#45](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/45) | Joseph| None| 3 | 2| |
 | Complete wireframe design for customer pickup|[#46](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/46) |Spencer |None | 3 | 2| |
 | Complete task flows  for make/fulfill orders|[#47](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/47)  | Joseph | None| 1 | 0.5 | |
-| Complete task flows  for customer pickup|[#48](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/48)  | Spencer| None| 1 | 0.5 | |
+| Complete task flows  for customer pickup|[#48](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/48)  | Spencer| Delivered| 1 | 0.5 | |
 |2B|
 | Complete Developer's guide| [#33](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/33) | | In-Progress| 3 | 4.5 | Need to update once more information about user data is available/decided |
 | Complete User's guide| [#34](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/34) | |In-Progress| 3 | 4.5 |  |

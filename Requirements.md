@@ -90,3 +90,43 @@ Security features must be implemented using Spring Security
 - [Invalid Fields] If the username does not match an existing username or a password does not match for an existing username, the user is not logged into the system and an error message is displayed. 
 - [Already Logged In] If the user is already logged in 
 
+## Use Case #3: View and Fulfill Beverage Orders
+
+### Preconditions
+- A user has started the program
+- A user logs in as a staff member and can view the main staff menu
+- One or more separate users logged in as customers have successfully created beverage orders using the ordering functionality
+### Main Flow
+1. A user clicks on the “View Beverage Orders” 
+2. A view is brought up containing a list of orders that customers have made. Each order has: 
+- The username/name of the customer 
+- The recipe associated with the order
+3. A user clicks a “Complete” button associated with an order and the order is cleared off the screen
+4. User returns to the staff home screen
+### Subflows
+- [No Orders] If no orders have been made, no orders will show up on the View Beverage Orders page
+### Alternative Flows
+- [Completed Order] If a user tries to fulfill an order that has already been completed by another staff member, an error message is displayed 
+
+## Use Case #4: Customer Order Pickup
+
+### Preconditions 
+- A user has started the program
+- A user logs in as a customer and can view the main customer menu
+- Customer uses the ordering functionality to create a new order and returns to the main menu
+- Staff member has completed the order using the View and Fulfill Beverage Orders functionality 
+### Main Flow
+1. User clicks on “View Orders” 
+2. A view is brought up containing any orders that have been made. The orders have (at least) the following elements: 
+- The beverage associated with the order 
+- The status of the order (whether or not it is completed)
+3. User clicks on the “Pick-Up” button associated with an order with the “Completed” status
+4. The completed order disappears from the view
+5. The user returns to the customer home screen
+### Subflows
+- [No Orders] If no orders have been made, no orders will show up in the View Orders menu
+### Alternative Flows
+- [Incomplete] If an order does not have “Completed” status and the user attempts to pick it up, the order will not be cleared and an error message will be displayed 
+- [Picked-Up] If an order has already been picked up by the same user signed into another tab and the user attempts to click the Pick-Up button again, an error message will be displayed
+
+

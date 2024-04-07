@@ -27,3 +27,12 @@
 |User is able to tell that they were unable to pick up the order |Label that contains the error message |Label should be placed next to the button where the unsuccessful pickup happened |
 
 # Wireframes
+
+![](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/main/CoffeeMaker-Individual/images/Customer%20Order%20-%20No%20Orders.png?raw=true)
+The user enters the page when they haven't made any orders. 
+
+![](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/main/CoffeeMaker-Individual/images/Customer%20Order%20-%20Completed%20Order.png?raw=true)
+The user enters the page when orders have been made. They click the Pick-Up button and remove the completed Latte order.
+
+![](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/main/CoffeeMaker-Individual/images/Customer%20Order%20-%20Incomplete%20Order.png?raw=true)
+The user enters the page when orders have been made. They click the Pick-Up button for the incomplete Mocha and trigger the error message.

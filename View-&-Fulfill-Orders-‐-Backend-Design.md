@@ -58,7 +58,7 @@ JSON Input
                  "amount": 2
              }
          ]
-     },
+     }
  }
 ```
 

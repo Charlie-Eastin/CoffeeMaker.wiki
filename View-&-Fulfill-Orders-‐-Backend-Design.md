@@ -28,11 +28,11 @@ Add status
 
 **POST**
 
-Name of Function: addOrder()
+Name of Function: addOrder(money: int, recipe: Recipe)
 
 Relative URL: /api/v1/orders
 
-Description: REST API method to add an order
+Description: REST API method to add an order to the database
 
 JSON Input
 ```

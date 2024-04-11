@@ -62,6 +62,15 @@ JSON Input
  }
 ```
 
+JSON Output
+```
+ {
+     "message": "Order successfully added"
+ }
+```
+
+We would expect the API to return a 200/OK and the output
+
 
 
 

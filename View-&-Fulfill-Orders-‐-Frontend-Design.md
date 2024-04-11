@@ -39,16 +39,16 @@
 
 # Wireframes 
 The view Orders page should be easily viewable with the other options for staff, on the view Orders page, in this case there are no orders and therefore no buttons. The user may return to their home screen by clicking the "Home" button.
-!(No Orders)[https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/main/CoffeeMaker-Individual/images/TP-ViewWF5.png]
+![](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/main/CoffeeMaker-Individual/images/TP-ViewWF5.png)
 
 The user opens the view orders page and there are three recipes within the view orders list. They display their id, Recipe name, customer it belongs to and Status. Status is a string that each order has to display its current status to both staff and customer, READY means available to pick up but not picked up, NOT READY means not available to pick up, PICKUP means the order has been picked up and can be safely deleted, CANCELED means the order has been deleted from the staff side. Here, each order is displayed in a list with their fields showing, the staff have an option to complete or delete each order. The buttons to the side make it easy to see which object the button pertains to. The user clicks Complete and the complete button is disabled, only when successful. Then the status is updated to READY and persists in the list until deleted or picked up status is received. The customer should be notified when the staff updates status and vice versa.
 
-!(Complete Order)[https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/main/CoffeeMaker-Individual/images/TP-ViewWF2.png]
+![](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/main/CoffeeMaker-Individual/images/TP-ViewWF2.png)
 
 The user tries to complete the order but the inventory has insufficient ingredients for the recipe requested, an error message displays under the list that says "Insufficient Ingredients", the complete button is still available but the error will display again. This is so the staff may add inventory and click it again successfully. The object persists in the database and no status is updated.
 
-!(No Ingredients)[https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/main/CoffeeMaker-Individual/images/TP-ViewWF3.png]
+![](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/main/CoffeeMaker-Individual/images/TP-ViewWF3.png)
 This time, after the user tries unsuccessfully to complete the order, they decide to delete it. This will remove the object from the staffs order list and update the status of the same object, which persists in the customer's order list and updates to CANCELED.
 
-!(Delete)[https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/main/CoffeeMaker-Individual/images/TP-ViewWF4.png]
+![](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/main/CoffeeMaker-Individual/images/TP-ViewWF4.png)
 

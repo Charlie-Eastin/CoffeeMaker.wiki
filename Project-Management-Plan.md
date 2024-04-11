@@ -60,13 +60,13 @@ Delivered = In Main Branch after acceptance testing. <br>
 |-----------------------------------------------------|--------:|-------|------------|----------------------: |------------------: |--------- |
 | Complete Use Cases for make/fulfill orders| [#37](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/37) | Spencer |Delivered| 1 | | |
 | Complete Use Cases for customer pickup| [#38](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/38) | Spencer |Delivered| 1 | | |
-| Complete backend static design make/fulfill orders|[#39](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/39) | Grant/Joseph | None | | |
+| Complete backend static design make/fulfill orders|[#39](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/39) | Grant/Joseph | In Progress| | |
 | Complete backend static design customer pickup|[#40](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/40) | Charlie | None | | |
-| Complete sequence design for make/fulfill orders|[#41](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/41) | Grant/Joseph |None| 2 | | |
+| Complete sequence design for make/fulfill orders|[#41](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/41) | Grant/Joseph |In Progress| 2 | | |
 | Complete sequence design for customer pickup|[#42](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/42) | Charlie |None| 2 | | |
 | Complete endpoint design for make/fulfill orders|[#43](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/43) | Grant |None | 1 | | |
 | Complete endpoint design for customer pickup|[#44](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/44) | Charlie |None | 1 | | |
-| Complete wireframe design for make/fulfill orders|[#45](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/45) | Joseph| None| 3 | 2| |
+| Complete wireframe design for make/fulfill orders|[#45](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/45) | Joseph| Delivered| 2 | 1.5| |
 | Complete wireframe design for customer pickup|[#46](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/46) |Spencer |Delivered | 3 | 2| |
 | Complete task flows  for make/fulfill orders|[#47](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/47)  | Joseph | Delivered | 1 | 0.5 | |
 | Complete task flows  for customer pickup|[#48](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/48)  | Spencer| Delivered| 1 | 0.5 | |

@@ -10,7 +10,7 @@ We also aim to complete a guide for developers to help with adding future functi
 |--------|-----------|-----------|-----------|
 |User Roles | Iteration 1 | Static design: caeastin <br> Sequence design: jdknizle <br> Endpoints: Team <br> Backend: Charlie, Jeremiah | Wireframes/navmap: jejacks8 <br> Task flows: Spencer <br> Frontend: Spencer, Grant, Joseph |
 |View and Fulfil Beverage Orders| Iteration 2 |Static design: Grant, Joseph <br> Sequence design: Grant, Joseph <br> Endpoints: Team <br> Backend: Grant <br> Wireframes/navmap: Joseph <br> Task flows: Joseph <br> Frontend: Joseph, Grant|
-|Customer Order Pickup| Iteration 2 | | Static design: Charlie<br> Sequence design: Jeremiah <br> Endpoints: Charlie<br> Backend: Charlie, Jeremiah <br> Wireframes/navmap: jejacks8 <br> Task flows: Spencer <br> Frontend: Spencer| |
+|Customer Order Pickup| Iteration 2 | | Static design: Charlie<br> Sequence design: <br> Endpoints: Charlie<br> Backend: Charlie, Jeremiah <br> Wireframes/navmap: Spencer <br> Task flows: Spencer <br> Frontend: Spencer| |
 |Developer's Guide | Iteration 1| Grant ||
 |User's Guide (+ finishing Developer's Guide) | Iteration 2 | Jeremiah | |
 

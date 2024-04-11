@@ -69,7 +69,7 @@ JSON Output
  }
 ```
 
-We would expect the API to return a 200/OK and the output
+We would expect the API to return a 200/OK and the output above
 
 
 

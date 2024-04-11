@@ -38,6 +38,11 @@ JSON Input
 ```
  {
      "money": 5,
+     "Customer":
+     {
+         "name": "John",
+         "money: 10
+     },
      "Recipe": 
      {
          "id": 1,
@@ -57,8 +62,9 @@ JSON Input
                  "name": "Caramel",
                  "amount": 2
              }
-         ]
-     }
+         ]   
+     },
+     "status": created
  }
 ```
 

@@ -8,11 +8,11 @@ We also aim to complete a guide for developers to help with adding future functi
 
 |Feature |Iteration #| Subteam 1 | Subteam 2 | 
 |--------|-----------|-----------|-----------|
-|User Roles | Iteration 1 | static design: caeastin <br> Sequence design: jdknizle <br> endpoints: Team <br> Backend: Charlie, Jeremiah | Wireframes/navmap: jejacks8 <br> Task flows: Spencer <br> Frontend: Spencer, Grant, Joseph |
-|View and Fulfil Beverage Orders| Iteration 2 |static design: Jeremiah, Joseph <br> Sequence design: Jeremiah, Joseph <br> endpoints: Team <br> Backend: Jeremiah, Grant | Wireframes/navmap: Joseph <br> Task flows: Joseph <br> Frontend: Joseph, Grant|
-|Customer Order Pickup| Iteration 2 | static design: Charlie<br> Sequence design: Jeremiah <br> endpoints: Charlie<br> Backend: Charlie, Jeremiah | Wireframes/navmap: jejacks8 <br> Task flows: Spencer <br> Frontend: Spencer| |
-|Developers Guide | Iteration 1| Grant ||
-|User's Guide | Iteration 2 | Jeremiah | |
+|User Roles | Iteration 1 | Static design: caeastin <br> Sequence design: jdknizle <br> Endpoints: Team <br> Backend: Charlie, Jeremiah | Wireframes/navmap: jejacks8 <br> Task flows: Spencer <br> Frontend: Spencer, Grant, Joseph |
+|View and Fulfil Beverage Orders| Iteration 2 |Static design: Grant, Joseph <br> Sequence design: Grant, Joseph <br> Endpoints: Team <br> Backend: Grant <br> Wireframes/navmap: Joseph <br> Task flows: Joseph <br> Frontend: Joseph, Grant|
+|Customer Order Pickup| Iteration 2 | | Static design: Charlie<br> Sequence design: Jeremiah <br> Endpoints: Charlie<br> Backend: Charlie, Jeremiah <br> Wireframes/navmap: jejacks8 <br> Task flows: Spencer <br> Frontend: Spencer| |
+|Developer's Guide | Iteration 1| Grant ||
+|User's Guide (+ finishing Developer's Guide) | Iteration 2 | Jeremiah | |
 
 ## Process Plan
 We will follow our assigned tasks and ask on discord if we need help on a task or if we will not complete it on time. We will aim to split the work evenly and to play to each other's strengths. We will make issues for our tasks so that it'll be easy to monitor the progress of a certain task.

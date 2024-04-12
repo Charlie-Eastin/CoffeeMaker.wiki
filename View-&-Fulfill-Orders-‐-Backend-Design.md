@@ -4,7 +4,7 @@
 
 Created by Charlie, Joseph, and Grant
 
-ADD EXPLANATION
+The Order model was created to map what a customer is ordering and the stage in preparation of the order. An order has an id, status, and name to help uniquely identify it. The user roles of customer and staff were also modified to facilitate the modification and creation of orders. The customer now has a list of orders and the ability to make a new order via addOrder and pick it up via pickupOrder(); The staff can get and prepare orders via getOrder and fulfillOrder. The APIOrderController was added to facilitate the addOrder function by the customer using the existing makeCoffee method to verify there are enough ingredients. The new OrderService works with the new OrderRepository to get/save orders from customers with the intention of staff getting them to prepare.
 
 # Dynamic Design
 

@@ -71,7 +71,7 @@ Delivered = In Main Branch after acceptance testing. <br>
 | Complete task flows  for make/fulfill orders|[#47](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/47)  | Joseph | Delivered | 1 | 0.5 | |
 | Complete task flows  for customer pickup|[#48](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/48)  | Spencer| Delivered| 1 | 0.5 | |
 |2B|
-| Complete Developer's guide| [#33](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/33) | | In-Progress| 3 | 4.5 | Need to update once more information about user data is available/decided |
+| Complete Developer's guide| [#33](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/33) | Grant | Delivered| 3 | 4.5 | Need to update once more information about user data is available/decided |
 | Complete User's guide| [#34](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/34) | Jeremiah |In-Progress| 4.5 | |  |
 
 

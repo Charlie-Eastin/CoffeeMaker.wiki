@@ -8,6 +8,7 @@ ADD EXPLANATION
 
 # Dynamic Design
 
+Dynamic Design is the same for Customer Order Pickup and can be found here: https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/wiki/Customer-Order-Pickup-%E2%80%90-Backend-Design
 
 # Endpoints:
 

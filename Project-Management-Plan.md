@@ -73,6 +73,10 @@ Delivered = In Main Branch after acceptance testing. <br>
 |2B|
 | Complete Developer's guide| [#33](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/33) | Grant | Delivered| 3 | 4.5 | Need to update once more information about user data is available/decided |
 | Complete User's guide| [#34](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/34) | Jeremiah |In-Progress| 4.5 | |  |
-
-
-
+|Backend Models | | |
+|Backend API | | |
+|View & Fulfill Orders Frontend | | |
+|Customer Order Pickup Frontend | | | 
+|System Test Updates | | |
+|Backend Unit Testing | | |
+| | | |

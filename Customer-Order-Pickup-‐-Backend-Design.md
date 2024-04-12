@@ -5,7 +5,7 @@ Static UML design is the same for View/Fulfill Orders and can be found here: htt
 ## Dynamic Design
 ![Untitled](https://media.github.ncsu.edu/user/22805/files/6f996402-dc6c-4fd2-8413-07732076bab7)
 
-This design assumes that the user has already logged in like depicted in the user roles sequence diagram and that there exists recipe that the inventory has enough ingredients for. 
+This design assumes that the user has already logged in like depicted in the user roles sequence diagram and that there exists recipe that the inventory has enough ingredients for. For a order to be picked up it first needs to be requested by a user
 
 
 # Endpoints:

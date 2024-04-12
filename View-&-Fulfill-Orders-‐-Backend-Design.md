@@ -91,7 +91,7 @@ Name of Function: FufillOrder(order:Order)
 
 Relative URL: /api/v1/orders/orderId
 
-Description: REST API method to add an order to the database
+Description: REST API method to edit order status
 
 JSON Input
 ```

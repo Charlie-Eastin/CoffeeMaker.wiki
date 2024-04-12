@@ -1,0 +1,65 @@
+# Logging in
+
+All users will be redirected to a login page upon opening the site.
+
+(Insert login page image here)
+
+For users, enter your specified username and password. If you are not a registered user, or if your information was removed from the system for any reason, you will need to contact a system administrator.
+For staff members, enter your specified username and password. Login information is deleted upon contract termination.
+
+# Customer Options
+
+Customers will see a page like this:
+
+(Insert customer index image here)
+
+As you can see, customers are able to make an order and view the order status.
+
+## Making an order
+
+(Insert Make Order screen image)
+
+First, select the type of beverage you wish to make. These correspond to recipes that are available to be made by the staff. Then, enter the amount you wish to pay for the beverage. If you do not have enough money for the transaction, then we kindly suggest you return with the required amount. If you do, your order will be placed and you will be redirected to the order status page.
+
+## Checking your order
+
+(Insert order status screen here)
+
+Once an order has been placed, navigate to the insert order status page as a customer. You will be able to view the status of your order.
+Key:
+Queued - Your order has been placed but is not yet being worked on.
+In Progress - Your order has been placed and is being made.
+Ready - Your order is ready for pickup.
+
+If your order is ready, a button will be displayed as shown in the following image:
+
+(Insert order ready image)
+
+Click on the button in order to pick up your order, where you can then place another order if you wish.
+
+# Staff Options
+
+Staff members have a variety of choices, as seen in the following image:
+
+(Show staff index page image)
+
+To put it simply, staff members can handle customer orders, manage the inventory, or manage the recipes in the system.
+
+## Update Inventory
+
+To update the inventory, there must first be ingredients in the system. If there are none, you will see this page:
+
+(Show empty inventory screen)
+
+To add an ingredient, click the "Add Ingredient" button. Once you have one ingredient or more, you can enter or alter their names and values in the inventory. Remember that entering negative values for an ingredient is not allowed. When you are done making the changes you want, click "Submit" to save your changes. There is NO AUTOSAVE. When you're done, click the home button to go back.
+
+(Insert image of submission and home button example, use arrows)
+
+## Add Recipe
+
+
+
+
+
+
+

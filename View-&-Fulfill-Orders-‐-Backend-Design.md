@@ -20,10 +20,17 @@ Relative URL: /api/v1/orders
 
 Description: REST API method to gain access to all orders
 
-JSON Data for a customer user:
+
+JSON Data for a order:
 ```
-ADD INFORMATION
-```
+[
+     {
+         "id": 7,
+         "user": "test",
+         "recipe": "coffee",
+         "status": "requested"
+     {
+]
 
 Add status
 

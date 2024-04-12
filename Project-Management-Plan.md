@@ -60,7 +60,7 @@ Delivered = In Main Branch after acceptance testing. <br>
 |-----------------------------------------------------|--------:|-------|------------|----------------------: |------------------: |--------- |
 | Complete Use Cases for make/fulfill orders| [#37](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/37) | Spencer |Delivered| 1 | | |
 | Complete Use Cases for customer pickup| [#38](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/38) | Spencer |Delivered| 1 | | |
-| Complete backend static design make/fulfill orders|[#39](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/39) | Grant/Joseph | Delivered| | |
+| Complete backend static design make/fulfill orders|[#39](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/39) | Grant/Joseph | Delivered| 1.5 | |
 | Complete backend static design customer pickup|[#40](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/40) | Charlie | None | | |
 | Complete sequence design for make/fulfill orders|[#41](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/41) | Grant | Delivered| 2 | 3 | |
 | Complete sequence design for customer pickup|[#42](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/42) | Charlie |None| 2 | | |

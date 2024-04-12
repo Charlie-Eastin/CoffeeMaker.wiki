@@ -1,7 +1,9 @@
 
 Static UML design is the same for View/Fulfill Orders and can be found here: https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/wiki/View-&-Fulfill-Orders-%E2%80%90-Backend-Design
 
-The APIOrderController was added to facilitate the
+The Order model was created to map what a customer is ordering and the stage in preparation of the order. An order has an id, status, and name to help uniquely identify it.
+The APIOrderController was added to facilitate the addOrder function by the customer using the existing makeCoffee method to verify there are enough ingredients. 
+OrderService works with the OrderRepository to get/save orders from customers and 
 
 ## Dynamic Design
 ![Untitled](https://media.github.ncsu.edu/user/22805/files/6f996402-dc6c-4fd2-8413-07732076bab7)

@@ -57,9 +57,10 @@ To add an ingredient, click the "Add Ingredient" button. Once you have one ingre
 
 ## Add Recipe
 
+To add a new recipe, navigate to the "Add Recipe" page using the staff home page. You'll see a screen that looks like the following:
 
+(Insert add recipe page image here)
 
+To add a new recipe, enter the desired name and price, then add ingredients. A recipe cannot have no ingredients, so add at least one, as well as their amounts. Enter the name and price of the ingredient. To ensure this works with the inventory, make sure to enter the name EXACTLY (case sensitive) as is written in the inventory page. Alternatively, add the desired ingredient here and then add the ingredient to the inventory afterwards. Make sure the price is a positive value. Our corporation does not tolerate free recipes.
 
-
-
-
+## Edit Recipe

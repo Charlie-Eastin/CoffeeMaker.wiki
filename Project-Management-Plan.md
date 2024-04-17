@@ -71,12 +71,12 @@ Delivered = In Main Branch after acceptance testing. <br>
 | Complete task flows  for make/fulfill orders|[#47](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/47)  | Joseph | Delivered | 1 | 0.5 | |
 | Complete task flows  for customer pickup|[#48](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/48)  | Spencer| Delivered| 1 | 0.5 | |
 |2B|
-| Complete Developer's guide| [#33](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/33) | Grant | Delivered| 3 | 4.5 | Need to update once more information about user data is available/decided |
+| Complete Developer's guide| [#33](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/33) | Grant | Delivered| 3 | 4.5 | might need to update once more information about user data is available/decided |
 | Complete User's guide| [#34](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/34) | Jeremiah |In-Progress| 4.5 | |  |
-|Backend Models |[#52](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/52) | Charlie & Grant | None | | | |
-|Backend API |[#53](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/53) | Charlie & Grant | None | | |
+|Backend Models |[#52](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/52) | Charlie & Grant | In-Progress| | | |
+|Backend API |[#53](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/53) | Charlie & Grant | In-Progress| | |
 |View & Fulfill Orders Frontend |[#54](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/54) | Joseph | None | | |
 |Customer Order Pickup Frontend |[#55](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/55) | Spencer | In-Progress | | | 
 |System Test Updates |[#56](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/56) | Spencer | None | |
-|Backend Unit Testing |[#57](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/57) | Charlie & Grant | None | | |
+|Backend Unit Testing |[#57](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/57) | Charlie & Grant | In-Progress| | |
 | | | |

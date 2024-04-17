@@ -87,7 +87,7 @@ We would expect the API to return a 200/OK and the output above
 
 **PUT**
 
-Name of Function: FufillOrder(order:Order)
+Name of Function: fufillOrder(order:Order)
 
 Relative URL: /api/v1/orders/orderId
 

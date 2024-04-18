@@ -26,10 +26,11 @@ First, select the type of beverage you wish to make. These correspond to recipes
 (Insert order status screen here)
 
 Once an order has been placed, navigate to the insert order status page as a customer. You will be able to view the status of your order.
-Key:
-Queued - Your order has been placed but is not yet being worked on.
-In Progress - Your order has been placed and is being made.
-Ready - Your order is ready for pickup.
+<br>
+Key: <br>
+Queued - Your order has been placed but is not yet being worked on. <br>
+In Progress - Your order has been placed and is being made.<br>
+Ready - Your order is ready for pickup.<br>
 
 If your order is ready, a button will be displayed as shown in the following image:
 

@@ -25,14 +25,13 @@ First, select the type of beverage you wish to make. These correspond to recipes
 
 ![Customer pickup.](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/51c7e653c1df2afda664db01739036f7ed2c70f7/CoffeeMaker-Individual/images/UG-CustomerPickup.png)
 
-Once an order has been placed, navigate to the insert order status page as a customer. You will be able to view the status of your order.
+Once an order has been placed, navigate to the order pickup page. You will be able to view the status of your order.
 <br>
 Key: <br>
-Queued - Your order has been placed but is not yet being worked on. <br>
-In Progress - Your order has been placed and is being made.<br>
-Ready - Your order is ready for pickup.<br>
+Incomplete- Your order has been placed and will be ready shortly <br>
+Complete - Your order has been completed and is ready for pickup <br>
 
-Click on the button in order to pick up your order, where you can then place another order if you wish.
+Click on the button in order to pick up your order, where you can then place another order if you wish. Picking up an incomplete order will fail. Wait until a staff member has marked it as complete.
 
 # Staff Options
 

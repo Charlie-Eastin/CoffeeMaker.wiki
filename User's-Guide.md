@@ -29,7 +29,7 @@ Once an order has been placed, navigate to the order pickup page. You will be ab
 <br>
 Key: <br>
 Incomplete- Your order has been placed and will be ready shortly <br>
-Complete - Your order has been completed and is ready for pickup <br>
+Completed - Your order has been completed and is ready for pickup <br>
 
 Click on the button in order to pick up your order, where you can then place another order if you wish. Picking up an incomplete order will fail. Wait until a staff member has marked it as complete.
 

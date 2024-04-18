@@ -64,3 +64,21 @@ To add a new recipe, navigate to the "Add Recipe" page using the staff home page
 To add a new recipe, enter the desired name and price, then add ingredients. A recipe cannot have no ingredients, so add at least one, as well as their amounts. Enter the name and price of the ingredient. To ensure this works with the inventory, make sure to enter the name EXACTLY (case sensitive) as is written in the inventory page. Alternatively, add the desired ingredient here and then add the ingredient to the inventory afterwards. Make sure the price is a positive value. Our corporation does not tolerate free recipes.
 
 ## Edit Recipe
+
+To edit an existing recipe, navigate to the edit recipe page from the staff index menu. Once you've done that, you'll see a list of the current recipes in the system. 
+
+(Insert image of recipes in the page)
+
+Click on the recipe you want to edit. The screen should now show the details of the recipe. Edit each field exactly as you did when creating the recipe in order to change it to what you desire it to be. Then, make sure to press the submit button when you're done. If you do not press submit, your changes will not be saved.
+
+## Delete Recipe
+
+To delete an existing recipe, navigate to the delete recipe page from the staff index menu. Once you've done that, you'll see a list of the current recipes in the system.
+
+(Insert image of recipes in the page)
+
+To delete a single recipe, click on the recipe you wish to delete, then press the "Delete" button. To delete all recipes, make sure the check box labeled "Delete all recipes?" is marked before you press the delete button. 
+
+# Logging out.
+
+When you wish to log out, you must return to the index page if you are not already there. To reach the index page, click the "Home" button in the bottom left. Be warned, this will not save any changes you made to the page you are currently on. Then, when at the index page, you should see a "Sign out" button in the same position as where the home button was, the bottom left. Click the sign out button to return to the log-in page. Make sure to log out when you are using a public computer, or when others may access your workstation.

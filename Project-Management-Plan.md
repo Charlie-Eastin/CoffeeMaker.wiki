@@ -75,7 +75,7 @@ Delivered = In Main Branch after acceptance testing. <br>
 | Complete User's guide| [#34](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/34) | Jeremiah |In-Progress | 4.5 | |  |
 |Backend Models |[#52](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/52) | Charlie & Grant | Delivered | | | |
 |Backend API |[#53](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/53) | Charlie & Grant | Delivered | | |
-|View & Fulfill Orders Frontend |[#54](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/54) | Joseph | Delivered | | |
+|View & Fulfill Orders Frontend |[#54](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/54) | Joseph | Delivered | 3 | 3|
 |Customer Order Pickup Frontend |[#55](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/55) | Spencer | Delivered | | | 
 |System Test Updates |[#56](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/56) | Spencer | None | |
 |Backend Unit Testing |[#57](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/57) | Charlie & Grant | In-Progress| | |

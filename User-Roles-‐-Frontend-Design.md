@@ -37,20 +37,17 @@
 ## Login Wireframe and flow 
 The buttons and prompts to enter the password must be clear to the user. I choose to implement a typical looking login page for ease of use. There must also be clear error messages in the event of the user login failing, due to multiple reasons.
 
-![Login Page](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/2/user_roles-frontend-report/CoffeeMaker-Individual/images/WireframeUR1.png)
-
+![Login Page](https://media.github.ncsu.edu/user/24218/files/ec6eef57-ddf8-495f-a328-85381eb0a3d8)
 
 ## Customer Home Page
 The customer only maintains one functionality, and that is to make an order from the given recipes. The wireframe shows how the user may access the make order screen. The make order screen is a reworked make coffee page as they carry mostly the same functionality.
 
-![Customer Home Page](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/2/user_roles-frontend-report/CoffeeMaker-Individual/images/WireframeCustomer.png)
-
+![Customer Home Page](https://media.github.ncsu.edu/user/24218/files/5b0bd8fc-7512-4bf4-9122-3c10735e6291)
 
 ## Staff Home Page 
 The staff home page is filled with a lot more options, all of which are already implemented in the base CoffeeMaker project. The staff has the ability to select any of these and make changes to the database. At one point, fulfill order will be added to these options.
 
-![Staff Home Page](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/2/user_roles-frontend-report/CoffeeMaker-Individual/images/WireframeStaff.png)
-
+![Staff Home Page](https://media.github.ncsu.edu/user/24218/files/36ce7f8f-dfaf-4ec8-bc0d-30daeada2b6f)
 
 # Design Alterations 
 

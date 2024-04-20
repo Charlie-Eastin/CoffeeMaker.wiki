@@ -80,3 +80,13 @@ Delivered = In Main Branch after acceptance testing. <br>
 |System Test Updates |[#56](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/56) | Spencer | None | |
 |Backend Unit Testing |[#57](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/57) | Charlie & Grant | In-Progress| | |
 | | | |
+
+## Final Tasks
+
+| Task                                               | Issue # | Owner | Status     | Estimated Person Hours | Actual Person Hours | Comments |
+|-----------------------------------------------------|--------:|-------|------------|----------------------: |------------------: |--------- |
+| Finish Users Guide | | | | | | |
+| Finish Developers Guide | | | | | | |
+| Final System Tests | | | | | | |
+| Update any design documents with changes | Everyone | | | | | |
+| Outstanding unit tests | | | | | | |

@@ -11,13 +11,13 @@ For staff members, enter your specified username and password. Login information
 
 Customers will see a page like this:
 
-![Customer Menu](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/51c7e653c1df2afda664db01739036f7ed2c70f7/CoffeeMaker-Individual/images/UG-CustomerIndex.png)
+![CustomerIndex](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/6b4fc56e1106ac01492ef9bffe0edae102b2859c/CoffeeMaker-Individual/images/UG-CustomerIndex.png)
 
 As you can see, customers are able to make an order and view the order status.
 
 ## Making an order
 
-![Place Order](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/6b4fc56e1106ac01492ef9bffe0edae102b2859c/CoffeeMaker-Individual/images/UG-MakeOrder.png)
+![MakeOrder](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/6b4fc56e1106ac01492ef9bffe0edae102b2859c/CoffeeMaker-Individual/images/UG-MakeOrder.png)
 
 First, select the type of beverage you wish to make. These correspond to recipes that are available to be made by the staff. Then, enter the amount you wish to pay for the beverage. If you do not have enough money for the transaction, then we kindly suggest you return with the required amount. If you do, your order will be placed and you will be redirected to the order status page.
 
@@ -37,7 +37,7 @@ Click on the button in order to pick up your order, where you can then place ano
 
 Staff members have a variety of choices, as seen in the following image:
 
-![Staff Menu](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/51c7e653c1df2afda664db01739036f7ed2c70f7/CoffeeMaker-Individual/images/UG-StaffIndex.png)
+![StaffIndex](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/6b4fc56e1106ac01492ef9bffe0edae102b2859c/CoffeeMaker-Individual/images/UG-StaffIndex.png)
 
 To put it simply, staff members can handle customer orders, manage the inventory, or manage the recipes in the system.
 
@@ -79,4 +79,4 @@ To delete a single recipe, click on the recipe you wish to delete, then press th
 
 When you wish to log out, you must return to the index page if you are not already there. To reach the index page, click the "Home" button in the bottom left. Be warned, this will not save any changes you made to the page you are currently on. Then, when at the index page, you should see a "Sign out" button in the same position as where the home button was, the bottom left. Click the sign out button to return to the log-in page. Make sure to log out when you are using a public computer, or when others may access your workstation.
 
-![Sign Out Page](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/51c7e653c1df2afda664db01739036f7ed2c70f7/CoffeeMaker-Individual/images/UG-SignOut.png)
+![SignOut](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/6b4fc56e1106ac01492ef9bffe0edae102b2859c/CoffeeMaker-Individual/images/UG-SignOut.png)

@@ -61,11 +61,11 @@ Delivered = In Main Branch after acceptance testing. <br>
 | Complete Use Cases for make/fulfill orders| [#37](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/37) | Spencer |Delivered| 1 | | |
 | Complete Use Cases for customer pickup| [#38](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/38) | Spencer |Delivered| 1 | | |
 | Complete backend static design make/fulfill orders|[#39](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/39) | Grant/Joseph | Delivered| 1.5 | 1.5 |
-| Complete backend static design customer pickup|[#40](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/40) | Charlie | None | | |
+| Complete backend static design customer pickup|[#40](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/40) | Charlie | Delivered | 2| 2|
 | Complete sequence design for make/fulfill orders|[#41](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/41) | Grant | Delivered| 2 | 3 | |
-| Complete sequence design for customer pickup|[#42](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/42) | Charlie |None| 2 | | |
+| Complete sequence design for customer pickup|[#42](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/42) | Charlie |Delivered| 2 | |2 |
 | Complete endpoint design for make/fulfill orders|[#43](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/43) | Grant | In Progress | 1 | | |
-| Complete endpoint design for customer pickup|[#44](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/44) | Charlie |None | 1 | | |
+| Complete endpoint design for customer pickup|[#44](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/44) | Charlie |Delivered| 2 | |2 |
 | Complete wireframe design for make/fulfill orders|[#45](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/45) | Joseph| Delivered| 2 | 1.5| |
 | Complete wireframe design for customer pickup|[#46](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/46) |Spencer |Delivered | 3 | 2| |
 | Complete task flows  for make/fulfill orders|[#47](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/47)  | Joseph | Delivered | 1 | 0.5 | |
@@ -73,12 +73,12 @@ Delivered = In Main Branch after acceptance testing. <br>
 |2B|
 | Complete Developer's guide| [#33](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/33) | Grant | Delivered| 3 | 4.5 | might need to update once more information about user data is available/decided |
 | Complete User's guide| [#34](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/34) | Jeremiah |In-Progress | 4.5 | |  |
-|Backend Models |[#52](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/52) | Charlie & Grant | Delivered | | | |
-|Backend API |[#53](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/53) | Charlie & Grant | Delivered | | |
+|Backend Models |[#52](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/52) | Charlie & Grant | Delivered | 4| 4| |
+|Backend API |[#53](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/53) | Charlie & Grant | Delivered |5 | 5|
 |View & Fulfill Orders Frontend |[#54](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/54) | Joseph | Delivered | 3 | 3|
 |Customer Order Pickup Frontend |[#55](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/55) | Spencer | Delivered | | | 
 |System Test Updates |[#56](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/56) | Spencer | None | |
-|Backend Unit Testing |[#57](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/57) | Charlie & Grant | In-Progress| | |
+|Backend Unit Testing |[#57](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/issues/57) | Charlie & Grant | Delivered| 4 | 4 |
 | | | |
 
 ## Final Tasks

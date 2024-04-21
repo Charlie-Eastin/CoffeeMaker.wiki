@@ -75,6 +75,14 @@ To delete an existing recipe, navigate to the delete recipe page from the staff 
 
 To delete a single recipe, click on the recipe you wish to delete, then press the "Delete" button. To delete all recipes, make sure the check box labeled "Delete all recipes?" is marked before you press the delete button. 
 
+## Fulfill orders
+
+To fulfill an order that the customer has placed, navigate to the "View orders" screen. It should look this the following:
+
+![ViewOrders](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/6b4fc56e1106ac01492ef9bffe0edae102b2859c/CoffeeMaker-Individual/images/UG-ViewOrders.png)
+
+Once you've done that, simply click the "Complete" button. It will be marked complete and disappear, but on the user's screen it will appear green and say complete, and they can pick it up.
+
 # Logging out.
 
 When you wish to log out, you must return to the index page if you are not already there. To reach the index page, click the "Home" button in the bottom left. Be warned, this will not save any changes you made to the page you are currently on. Then, when at the index page, you should see a "Sign out" button in the same position as where the home button was, the bottom left. Click the sign out button to return to the log-in page. Make sure to log out when you are using a public computer, or when others may access your workstation.

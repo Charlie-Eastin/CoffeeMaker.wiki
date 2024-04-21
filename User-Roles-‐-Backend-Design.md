@@ -27,6 +27,9 @@ At this point, it should be impossible for the username to not be found, since i
 
 In the event that the user is already logged in, Spring Security _should_ not allow them to log in, at least not from the same computer. This has not been confirmed. If not, we may need to alter the design in the future.
 
+## Design Changes
+The only design change is that the frontend also checks the role using another endpoint we created. 
+
 
 # Endpoints:
 
@@ -62,6 +65,9 @@ JSON Data for a staff user with no orders:
 ```
 
 Return a status of 200/OK if the user exists (and has been authenticated). Return a status of 404 if user is not found.
+
+## Design Changes
+The only endpoint design change was that we added two new endpoints, api/v1/username and api/v1/role. These API endpoints have no JSON data besides the return value, which is a string that says "CUSTOMER", "STAFF", or the username of the logged-in user.
 
 
 

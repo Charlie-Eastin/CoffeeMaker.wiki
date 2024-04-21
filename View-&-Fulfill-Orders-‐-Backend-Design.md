@@ -88,6 +88,9 @@ JSON Output
 
 We would expect the API to return a 200/OK and the output above
 
+## Add Order Design Changes
+We ended up making the url /api/v1/{name}/orders for easier organization.
+
 **PUT**
 
 Name of Function: fufillOrder(order:Order)

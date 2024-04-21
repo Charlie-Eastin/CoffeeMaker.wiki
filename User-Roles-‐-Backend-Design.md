@@ -11,6 +11,9 @@ Additionally, in the CoffeeMaker package, two classes were added for use with Sp
 
 Also, note that the User class contains a field "Type". This will be a variable representing the type or role of the user, so that they can be differentiated between each other on the frontend.
 
+## Design Changes
+We ended up deviating from this original design quite a bit. We didn't end up using a String stored password, or having the list of orders be in the Staff class. Instead of we had the list of orders in the Customer class. Additionally, we changes the User Service to just be a Customer Service since we didn't need a staff Service. 
+
 # Dynamic Design
 
 ![](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/160a3d04a2872b57d727a659f33f62a804242d84/CoffeeMaker-Individual/images/UserRolesSequence.png)

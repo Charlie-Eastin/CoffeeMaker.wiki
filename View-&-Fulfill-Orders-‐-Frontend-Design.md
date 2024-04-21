@@ -52,3 +52,7 @@ This time, after the user tries unsuccessfully to complete the order, they decid
 
 ![](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/main/CoffeeMaker-Individual/images/TP-ViewWF4.png)
 
+
+# Design Alterations
+We ended up deleting the remove functionality from the staff options, only allowing a complete option. This was changed so that an endpoint requiring a customer to delete was not used in the staff functionality. The delete order route was already occupied by this endpoint so we would need a customer, since the functionality was not REQUIRED by the problem statement, the remove functionality was removed.
+

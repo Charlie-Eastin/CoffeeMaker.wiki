@@ -17,7 +17,7 @@ As you can see, customers are able to make an order and view the order status.
 
 ## Making an order
 
-![Place Order](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/51c7e653c1df2afda664db01739036f7ed2c70f7/CoffeeMaker-Individual/images/UG-MakeOrder.png)
+![Place Order](https://github.ncsu.edu/engr-csc326-spring2024/csc326-TP-213-2/blob/6b4fc56e1106ac01492ef9bffe0edae102b2859c/CoffeeMaker-Individual/images/UG-MakeOrder.png)
 
 First, select the type of beverage you wish to make. These correspond to recipes that are available to be made by the staff. Then, enter the amount you wish to pay for the beverage. If you do not have enough money for the transaction, then we kindly suggest you return with the required amount. If you do, your order will be placed and you will be redirected to the order status page.
 
